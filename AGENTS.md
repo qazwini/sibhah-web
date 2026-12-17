@@ -8,8 +8,8 @@ The layout follows nafilah.app (`~/Developer/nafilah/web`). No JavaScript, web f
 
 - The header and footer are repeated in both pages; change both.
 - Keep the URL `/terms/`: it is meant for the App Store privacy policy link. Update its date when the text changes.
-- When the app is out: swap "Coming soon" for the App Store badge and turn on the Safari banner. Both are in comments
-  in `index.html`.
+- The App Store button is on, by the owner's choice, since before the release; its link gives a 404 until the app is out.
+  When it is out, turn on the Safari banner too (in a comment in `index.html`).
 - `assets/phone.webp` is `App Store/screenshots/1-tasbih.png` from `~/Documents/Projects/Sibhah/` inside Nafilah's
   iPhone frame (screen at +75+66), 900 px wide. `assets/social.png` is the link preview image.
 - Preview: `python3 -m http.server 8000` from this folder.
