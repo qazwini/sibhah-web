@@ -1,0 +1,3 @@
+# Keeps the notes out of the published site.
+exclude:
+  - AGENTS.md
