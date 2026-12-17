@@ -1,7 +1,7 @@
 # sibhah.com
 
-Public repo `qazwini/sibhah-web`, served by GitHub Pages from `main`; pushing publishes. It sits in `web/` of the private
-app repo, which ignores it. DNS for sibhah.com is on Cloudflare.
+Public repo `qazwini/sibhah-web`, served by GitHub Pages from `main`; pushing publishes. The app is a
+separate private repo in `../ios`. DNS for sibhah.com is on Cloudflare.
 
 Plain HTML and CSS with no build step: the home page (`index.html`) and privacy and terms (`terms/index.html`).
 The layout follows nafilah.app (`~/Developer/nafilah/web`). No JavaScript, web fonts or third-party requests.
@@ -12,4 +12,4 @@ The layout follows nafilah.app (`~/Developer/nafilah/web`). No JavaScript, web f
   in `index.html`.
 - `assets/phone.webp` is `App Store/screenshots/1-tasbih.png` from `~/Documents/Projects/Sibhah/` inside Nafilah's
   iPhone frame (screen at +75+66), 900 px wide. `assets/social.png` is the link preview image.
-- Preview: `python3 -m http.server 8000 -d web` from the repo root.
+- Preview: `python3 -m http.server 8000` from this folder.
